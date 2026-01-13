@@ -43,74 +43,109 @@
 }
 
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
+  /* Modern Islamic Geometric Theme - Light Mode */
+  /* Primary: Deep Emerald Green (#047857) -> OKLCH approx 0.45 0.14 145 */
+  --primary: oklch(0.45 0.14 145); 
+  --primary-foreground: oklch(0.98 0.02 145);
+  
+  /* Sidebar Primary: Slightly darker emerald */
+  --sidebar-primary: oklch(0.40 0.14 145);
+  --sidebar-primary-foreground: oklch(0.98 0.02 145);
+
+  /* Charts: Emerald to Gold/Ochre spectrum */
+  --chart-1: oklch(0.45 0.14 145); /* Emerald */
+  --chart-2: oklch(0.65 0.18 85);  /* Gold/Ochre */
+  --chart-3: oklch(0.55 0.12 160); /* Teal */
+  --chart-4: oklch(0.70 0.15 60);  /* Burnt Orange */
+  --chart-5: oklch(0.35 0.10 145); /* Dark Green */
+
+  --radius: 0.5rem; /* Slightly more squared for geometric feel */
+
+  /* Background: Warm Off-White/Cream (#F9FAFB) */
+  --background: oklch(0.98 0.01 85);
+  --foreground: oklch(0.20 0.03 145); /* Dark Green-Grey */
+
+  /* Card: White with subtle warmth */
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
+  --card-foreground: oklch(0.20 0.03 145);
+
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
+  --popover-foreground: oklch(0.20 0.03 145);
+
+  /* Secondary: Gold/Ochre Accents (#D97706) -> OKLCH approx 0.65 0.18 85 */
+  --secondary: oklch(0.95 0.04 85); /* Very light gold background */
+  --secondary-foreground: oklch(0.45 0.14 145); /* Emerald text */
+
+  --muted: oklch(0.96 0.01 145);
+  --muted-foreground: oklch(0.55 0.05 145);
+
+  --accent: oklch(0.94 0.03 85); /* Light gold accent */
+  --accent-foreground: oklch(0.45 0.14 145);
+
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
+
+  --border: oklch(0.90 0.02 145);
+  --input: oklch(0.90 0.02 145);
+  --ring: oklch(0.45 0.14 145); /* Emerald ring */
+
+  --sidebar: oklch(0.99 0.005 85);
+  --sidebar-foreground: oklch(0.20 0.03 145);
+  --sidebar-accent: oklch(0.94 0.03 85);
+  --sidebar-accent-foreground: oklch(0.45 0.14 145);
+  --sidebar-border: oklch(0.90 0.02 145);
+  --sidebar-ring: oklch(0.45 0.14 145);
 }
 
 .dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  /* Modern Islamic Geometric Theme - Dark Mode */
+  /* Primary: Emerald Green */
+  --primary: oklch(0.45 0.14 145);
+  --primary-foreground: oklch(0.98 0.02 145);
+  
+  --sidebar-primary: oklch(0.45 0.14 145);
+  --sidebar-primary-foreground: oklch(0.98 0.02 145);
+
+  /* Background: Deep Dark Green/Grey */
+  --background: oklch(0.15 0.04 145);
+  --foreground: oklch(0.90 0.02 145);
+
+  /* Card: Slightly lighter dark green */
+  --card: oklch(0.20 0.05 145);
+  --card-foreground: oklch(0.90 0.02 145);
+
+  --popover: oklch(0.20 0.05 145);
+  --popover-foreground: oklch(0.90 0.02 145);
+
+  /* Secondary: Dark Gold */
+  --secondary: oklch(0.25 0.08 85);
+  --secondary-foreground: oklch(0.90 0.02 145);
+
+  --muted: oklch(0.25 0.04 145);
+  --muted-foreground: oklch(0.70 0.04 145);
+
+  --accent: oklch(0.25 0.08 85);
+  --accent-foreground: oklch(0.90 0.02 145);
+
+  --destructive: oklch(0.60 0.20 25);
+  --destructive-foreground: oklch(0.98 0 0);
+
+  --border: oklch(0.30 0.04 145);
+  --input: oklch(0.30 0.04 145);
+  --ring: oklch(0.45 0.14 145);
+
+  --chart-1: oklch(0.45 0.14 145);
+  --chart-2: oklch(0.65 0.18 85);
+  --chart-3: oklch(0.55 0.12 160);
+  --chart-4: oklch(0.70 0.15 60);
+  --chart-5: oklch(0.35 0.10 145);
+
+  --sidebar: oklch(0.18 0.05 145);
+  --sidebar-foreground: oklch(0.90 0.02 145);
+  --sidebar-accent: oklch(0.25 0.08 85);
+  --sidebar-accent-foreground: oklch(0.90 0.02 145);
+  --sidebar-border: oklch(0.30 0.04 145);
+  --sidebar-ring: oklch(0.45 0.14 145);
 }
 
 @layer base {
@@ -118,7 +153,11 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Almarai', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
@@ -134,6 +173,11 @@
 }
 
 @layer components {
+  /* RTL Support Utilities */
+  [dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
+  }
+  
   /**
    * Custom container utility that centers content and adds responsive padding.
    *
